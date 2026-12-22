@@ -42,4 +42,4 @@ workplace organization, and continuous improvement.
 
 ### 2. 5S Audit Dashboard
 
-![5S Audit Dashboard](5s-audit-dashboard.png)
+![5S Audit Dashboard](5s-audit-dashboard.png.png)
